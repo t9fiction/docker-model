@@ -9,7 +9,7 @@ client = OpenAI(
 )
 
 MODEL_NAME = "ai/smollm2:360M-Q4_K_M"
-PROMPT = "Tell me a joke."
+PROMPT = "Tell me a joke about Pakistan cricket."
 
 message = [
     {
@@ -34,3 +34,4 @@ try:
 
 except Exception as e:
     print(f"Error: {e}")
+    
